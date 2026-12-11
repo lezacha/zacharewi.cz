@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="fr" data-l="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grégory Zacharewicz</title>
+<meta name="claude:search" content="Site personnel bilingue (français/anglais) d'un professeur chercheur en modélisation et simulation. Une page d'accueil illustrée par un réseau animé de modèles couplés, puis les thèmes de recherche, le parcours, les responsabilités, des publications choisies, l'enseignement et le contact. Équivalent d'une page académique ou d'un CV en ligne.">
+<meta name="description" content="Grégory Zacharewicz — Professeur à IMT Mines Alès, directeur du laboratoire SyCoIA. Modélisation & simulation (DEVS, HLA/FMI), jumeaux numériques, interopérabilité, systèmes multi-agents et IA.">
+<meta property="og:title" content="Grégory Zacharewicz — Modélisation & Simulation">
+<meta property="og:description" content="Professeur à IMT Mines Alès, directeur du laboratoire SyCoIA, président de la SCS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#081a30);--ink:light-dark(#0c2340,#e8eef6);--mut:light-dark(#4a5b72,#a9b8cc);--navy:#0c2340;--coral:#f24962;--cyan:#00b8de;--soft:light-dark(#eef7fb,#0e2744);--line:light-dark(#d6e2ec,#1f3a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:28px}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,96px) 0}
+html[data-l=fr] [lang=en],html[data-l=en] [lang=fr]{display:none!important}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+nav .w{display:flex;align-items:center;gap:20px;height:60px}
+nav .brand{font:600 17px Sora,sans-serif;text-decoration:none;flex:none}
+nav .brand b{color:var(--coral)}
+nav .links{display:flex;gap:18px;margin-left:auto;font-size:14.5px;white-space:nowrap}
+nav .links a{text-decoration:none;opacity:.85}
+nav .links a:hover{opacity:1;color:var(--cyan)}
+#lg{flex:none;font:600 13px Inter,sans-serif;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5);border-radius:99px;min-height:36px;padding:0 14px;cursor:pointer}
+#lg:hover{border-color:var(--cyan)}
+#lg:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+@media(max-width:820px){nav .links{display:none}nav #lg{margin-left:auto}}
+</style>
+<nav>
+  <div class="w">
+    <a class="brand" href="#top">zacharewi<b>.</b>cz</a>
+    <div class="links">
+      <a href="#recherche"><span lang="fr">Recherche</span><span lang="en">Research</span></a>
+      <a href="#parcours"><span lang="fr">Parcours</span><span lang="en">Career</span></a>
+      <a href="#publications">Publications</a>
+      <a href="#enseignement"><span lang="fr">Enseignement</span><span lang="en">Teaching</span></a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button id="lg" type="button" aria-label="Switch language"><span lang="fr">English</span><span lang="en">Français</span></button>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:clamp(40px,6vw,72px) 0 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,60px);font-weight:700}
+.hero .role{font-size:clamp(17px,1.6vw,19px);color:#cfe0ef;margin:18px 0 26px;max-width:34em}
+.hero .role strong{color:#fff;font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.tags span{font-size:13.5px;padding:6px 12px;border-radius:99px;background:rgba(0,184,222,.14);color:#bdefff;border:1px solid rgba(0,184,222,.35)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:clamp(40px,6vw,72px)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.p{background:var(--coral);color:#fff}
+.btn.s{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.btn:hover{filter:brightness(1.08)}
+.fig{position:relative;align-self:end}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{font-size:13px;color:#8fb0cc;padding:8px 0 18px}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.cta{padding-bottom:8px}}
+</style>
+<header class="hero" id="top">
+  <div class="w">
+    <div>
+      <h1>Grégory Zacharewicz</h1>
+      <p class="role" lang="fr"><strong>Professeur à IMT Mines Alès</strong>, directeur du laboratoire SyCoIA — Systèmes Complexes &amp; Intelligence Artificielle (CERIS) — et président de la Society for Modeling &amp; Simulation International (SCS).</p>
+      <p class="role" lang="en"><strong>Full Professor at IMT Mines Alès</strong>, Director of the SyCoIA Lab — Complex Systems &amp; Artificial Intelligence (CERIS) — and President of the Society for Modeling &amp; Simulation International (SCS).</p>
+      <div class="tags">
+        <span>DEVS / G-DEVS</span><span>HLA · FMI</span><span lang="fr">Jumeaux numériques</span><span lang="en">Digital twins</span><span lang="fr">Interopérabilité des entreprises</span><span lang="en">Enterprise interoperability</span><span lang="fr">Systèmes multi-agents</span><span lang="en">Multi-agent systems</span><span lang="fr">Simulation &amp; IA</span><span lang="en">Simulation &amp; AI</span>
+      </div>
+      <div class="cta">
+        <a class="btn p" href="#publications"><span lang="fr">Publications choisies</span><span lang="en">Selected publications</span></a>
+        <a class="btn s" href="#contact"><span lang="fr">Me contacter</span><span lang="en">Get in touch</span></a>
+      </div>
+    </div>
+    <figure class="fig" style="margin:0">
+      <svg id="net" viewBox="0 0 600 440" role="img" aria-label="Réseau de modèles atomiques couplés échangeant des événements">
+        <defs>
+          <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1d3d63" stroke-width="1"/></pattern>
+        </defs>
+        <rect width="600" height="440" fill="url(#g)"/>
+        <rect x="24" y="24" width="552" height="300" rx="16" fill="none" stroke="#2c5a8a" stroke-dasharray="6 6"/>
+        <text x="40" y="50" fill="#7fa6c9" font-family="Inter" font-size="13">coupled model · N</text>
+        <g id="links" fill="none" stroke="#3b6f9f" stroke-width="2"></g>
+        <g id="nodes"></g>
+        <g id="toks"></g>
+        <text x="24" y="356" fill="#7fa6c9" font-family="Inter" font-size="13">s(t)</text>
+        <line x1="24" y1="420" x2="576" y2="420" stroke="#3b6f9f"/>
+        <polyline id="traj" fill="none" stroke="#f24962" stroke-width="2.5" points=""/>
+        <line id="now" x1="0" y1="362" x2="0" y2="420" stroke="#00b8de" stroke-width="1.5"/>
+      </svg>
+      <figcaption lang="fr">Modèles couplés à événements discrets : chaque impulsion est un événement transmis entre composants.</figcaption>
+      <figcaption lang="en">Coupled discrete-event models: each pulse is an event passed between components.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<style>
+.about .w{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.about p{margin:0 0 16px;max-width:68ch}
+.about .lead{font-size:clamp(19px,1.9vw,22px);line-height:1.45;font-family:Sora,sans-serif;font-weight:500}
+.keys{display:grid;gap:14px;align-content:start}
+.key{border-left:4px solid var(--cyan);padding:6px 0 6px 16px}
+.key b{display:block;font:700 clamp(26px,3vw,34px)/1.1 Sora,sans-serif;color:var(--coral)}
+.key span{color:var(--mut);font-size:15px}
+@media(max-width:860px){.about .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about" id="apropos">
+  <div class="w">
+    <div>
+      <h2><span lang="fr">À propos</span><span lang="en">About</span></h2>
+      <div lang="fr">
+        <p class="lead">Je conçois des méthodes et des outils pour modéliser, simuler et faire coopérer des systèmes complexes : entreprises en réseau, systèmes industriels, systèmes de santé et territoires.</p>
+        <p>Mes travaux s'appuient sur le formalisme DEVS (et son extension G-DEVS), la simulation distribuée (HLA, FMI) et les approches dirigées par les modèles pour l'interopérabilité des systèmes d'information d'entreprise. Ils se prolongent aujourd'hui vers les jumeaux numériques, la simulation multi-agents et l'articulation entre simulation et intelligence artificielle.</p>
+        <p>Professeur à IMT Mines Alès depuis 2018, j'y dirige le laboratoire SyCoIA au sein du centre CERIS. J'ai auparavant été maître de conférences à l'Université de Bordeaux (2007–2018), où j'ai obtenu mon HDR en 2014.</p>
+      </div>
+      <div lang="en">
+        <p class="lead">I design methods and tools to model, simulate and make complex systems work together: networked enterprises, industrial systems, healthcare systems and territories.</p>
+        <p>My work builds on the DEVS formalism (and its G-DEVS extension), distributed simulation (HLA, FMI) and model-driven approaches to the interoperability of enterprise information systems. It now extends to digital twins, multi-agent simulation and the interplay between simulation and artificial intelligence.</p>
+        <p>Full Professor at IMT Mines Alès since 2018, I lead the SyCoIA Lab within the CERIS research centre. I was previously Associate Professor at the University of Bordeaux (2007–2018), where I received my HDR (habilitation) in 2014.</p>
+      </div>
+    </div>
+    <div class="keys">
+      <div class="key"><b>SCS</b><span lang="fr">Président de la Society for Modeling &amp; Simulation International</span><span lang="en">President, Society for Modeling &amp; Simulation International</span></div>
+      <div class="key"><b>SyCoIA</b><span lang="fr">Directeur du laboratoire, IMT Mines Alès — CERIS</span><span lang="en">Lab Director, IMT Mines Alès — CERIS</span></div>
+      <div class="key"><b>50+</b><span lang="fr">articles dans des revues indexées (WoS / Scopus)</span><span lang="en">articles in indexed journals (WoS / Scopus)</span></div>
+      <div class="key"><b>4</b><span lang="fr">prix du meilleur article (I3M, I-ESA, IWEI, IEEE ICIS)</span><span lang="en">best paper awards (I3M, I-ESA, IWEI, IEEE ICIS)</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.res{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.card{background:var(--bg);border-radius:14px;padding:24px;border:1px solid var(--line)}
+.card svg{width:44px;height:44px;margin-bottom:14px}
+.card h3{font-size:19px;margin-bottom:10px}
+.card p{margin:0;color:var(--mut);font-size:15.5px}
+</style>
+<section class="res" id="recherche">
+  <div class="w">
+    <h2><span lang="fr">Thèmes de recherche</span><span lang="en">Research themes</span></h2>
+    <div class="grid" id="themes"></div>
+  </div>
+</section>
+
+<style>
+.tl{display:grid;gap:0;max-width:900px}
+.ev{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:16px 0;border-top:1px solid var(--line)}
+.ev .y{font:600 15px Sora,sans-serif;color:var(--coral)}
+.ev b{display:block;font-weight:600}
+.ev span{color:var(--mut);font-size:15px}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.roles li{margin-bottom:10px}
+.roles{padding-left:20px;margin:0}
+.roles b{font-weight:600}
+h3.sub{font-size:20px;margin-bottom:16px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.ev{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="parcours">
+  <div class="w two">
+    <div>
+      <h2><span lang="fr">Parcours</span><span lang="en">Career</span></h2>
+      <div class="tl" id="tl"></div>
+    </div>
+    <div>
+      <h3 class="sub"><span lang="fr">Responsabilités scientifiques</span><span lang="en">Service to the community</span></h3>
+      <ul class="roles" lang="fr">
+        <li><b>Président</b> de la Society for Modeling &amp; Simulation International (SCS)</li>
+        <li><b>General Chair</b> : IEEE/ACM DS-RT 2022 (Alès), SpringSim 2018, TMS/DEVS 2014 et 2019</li>
+        <li><b>Program Chair</b> : SpringSim 2016, SummerSim 2018 (50<sup>e</sup> édition), TMS/DEVS 2012–2013, CoMetS 2016, SESDE 2017 et 2019</li>
+        <li><b>Organisation de sessions spéciales</b> : APMS, I3M, MOSIM, Winter Simulation Conference</li>
+        <li><b>Relecteur</b> pour SIMULATION, Computers in Industry et de nombreuses conférences (WinterSim, I3M, I-ESA, INCOM, ECMS…)</li>
+      </ul>
+      <ul class="roles" lang="en">
+        <li><b>President</b> of the Society for Modeling &amp; Simulation International (SCS)</li>
+        <li><b>General Chair</b>: IEEE/ACM DS-RT 2022 (Alès), SpringSim 2018, TMS/DEVS 2014 and 2019</li>
+        <li><b>Program Chair</b>: SpringSim 2016, SummerSim 2018 (50th edition), TMS/DEVS 2012–2013, CoMetS 2016, SESDE 2017 and 2019</li>
+        <li><b>Special session organizer</b>: APMS, I3M, MOSIM, Winter Simulation Conference</li>
+        <li><b>Reviewer</b> for SIMULATION, Computers in Industry and many conferences (WinterSim, I3M, I-ESA, INCOM, ECMS…)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.pubs{background:var(--navy);color:#fff}
+.pubs h2{color:#fff}
+.pl{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.pl li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid #23466f}
+.pl .y{font:600 15px Sora,sans-serif;color:var(--cyan)}
+.pl .t{font-weight:600;color:#fff;display:block;margin-bottom:3px}
+.pl .a{color:#b7c9dc;font-size:15px}
+.pl .v{color:#8fb0cc;font-size:14.5px;font-style:italic}
+.ids{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.ids a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid #2f5a88;text-decoration:none;font-size:14.5px;font-weight:500}
+.ids a:hover{border-color:var(--cyan);color:var(--cyan)}
+.pubs .intro{color:#b7c9dc;max-width:62ch;margin:-12px 0 24px}
+@media(max-width:520px){.pl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="pubs" id="publications">
+  <div class="w">
+    <h2><span lang="fr">Publications choisies</span><span lang="en">Selected publications</span></h2>
+    <p class="intro" lang="fr">Une sélection. La liste complète et les textes en accès ouvert sont sur HAL.</p>
+    <p class="intro" lang="en">A selection. The full list and open-access versions are on HAL.</p>
+    <ul class="pl" id="pl"></ul>
+    <div class="ids">
+      <a href="https://cv.archives-ouvertes.fr/gregory-zacharewicz">HAL CV</a>
+      <a href="https://orcid.org/0000-0001-7726-1725">ORCID 0000-0001-7726-1725</a>
+      <a href="https://scholar.google.com/scholar?q=Gregory+Zacharewicz">Google Scholar</a>
+      <a href="https://dblp.org/search?q=Gregory+Zacharewicz">DBLP</a>
+      <a href="https://www.idref.fr/113338023">IdRef</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.teach .grid .card{border-top:4px solid var(--coral)}
+.teach p.i{max-width:68ch;color:var(--mut);margin:-12px 0 28px}
+</style>
+<section class="teach" id="enseignement">
+  <div class="w">
+    <h2><span lang="fr">Enseignement</span><span lang="en">Teaching</span></h2>
+    <p class="i" lang="fr">À IMT Mines Alès, j'enseigne la modélisation et la simulation aux élèves ingénieurs et j'encadre des doctorants, dont plusieurs en thèse CIFRE avec des partenaires industriels.</p>
+    <p class="i" lang="en">At IMT Mines Alès I teach modeling and simulation to engineering students and supervise PhD candidates, several of them in industrial (CIFRE) partnerships.</p>
+    <div class="grid" id="courses"></div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--coral);color:#fff}
+.contact .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.contact h2{color:#fff}
+.contact p{margin:0 0 8px;font-size:17px}
+.contact .mail{font:600 clamp(19px,2.4vw,26px) Sora,sans-serif;overflow-wrap:anywhere;display:inline-block;margin:6px 0 18px}
+#cp{min-height:44px;padding:0 18px;border-radius:10px;border:0;background:#fff;color:var(--coral);font:600 15px Inter,sans-serif;cursor:pointer}
+#cp:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+@media(max-width:760px){.contact .w{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--navy);color:#8fb0cc;font-size:14px;padding:22px 0}
+footer .w{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+</style>
+<section class="contact" id="contact">
+  <div class="w">
+    <div>
+      <h2>Contact</h2>
+      <p lang="fr">Collaborations de recherche, thèses, projets industriels ou invitations : écrivez-moi.</p>
+      <p lang="en">Research collaborations, PhD positions, industrial projects or invitations: drop me a line.</p>
+      <a class="mail" href="mailto:gregory.zacharewicz@mines-ales.fr">gregory.zacharewicz@mines-ales.fr</a><br>
+      <button id="cp" type="button"><span lang="fr">Copier l'adresse</span><span lang="en">Copy address</span></button>
+    </div>
+    <div>
+      <p><strong>IMT Mines Alès</strong></p>
+      <p lang="fr">Laboratoire SyCoIA — Centre CERIS</p>
+      <p lang="en">SyCoIA Lab — CERIS research centre</p>
+      <p>6 avenue de Clavières<br>30100 Alès, France</p>
+      <p><a href="https://www.imt-mines-ales.fr">imt-mines-ales.fr</a></p>
+    </div>
+  </div>
+</section>
+<footer><div class="w"><span>© <span id="yr">2026</span> Grégory Zacharewicz</span><span>zacharewi.cz</span></div></footer>
+
+<script>
+{
+const T=(fr,en)=>`<span lang="fr">${fr}</span><span lang="en">${en}</span>`;
+const ic={
+ devs:'<svg viewBox="0 0 44 44" fill="none" stroke="#00b8de" stroke-width="2.5"><rect x="4" y="12" width="14" height="20" rx="3"/><rect x="26" y="12" width="14" height="20" rx="3"/><path d="M18 22h8" stroke="#f24962"/></svg>',
+ hla:'<svg viewBox="0 0 44 44" fill="none" stroke="#00b8de" stroke-width="2.5"><path d="M4 30h36"/><circle cx="10" cy="14" r="5"/><circle cx="22" cy="14" r="5"/><circle cx="34" cy="14" r="5"/><path d="M10 19v11M22 19v11M34 19v11" stroke="#f24962"/></svg>',
+ twin:'<svg viewBox="0 0 44 44" fill="none" stroke="#00b8de" stroke-width="2.5"><rect x="4" y="10" width="15" height="24" rx="3"/><rect x="25" y="10" width="15" height="24" rx="3" stroke-dasharray="4 3"/><path d="M19 18h6M25 26h-6" stroke="#f24962"/></svg>',
+ inter:'<svg viewBox="0 0 44 44" fill="none" stroke="#00b8de" stroke-width="2.5"><circle cx="15" cy="22" r="10"/><circle cx="29" cy="22" r="10" stroke="#f24962"/></svg>',
+ mas:'<svg viewBox="0 0 44 44" fill="none" stroke="#00b8de" stroke-width="2.5"><circle cx="10" cy="12" r="4"/><circle cx="34" cy="12" r="4"/><circle cx="22" cy="34" r="4"/><path d="M14 12h16M12 16l8 14M32 16l-8 14" stroke="#f24962"/></svg>',
+ ai:'<svg viewBox="0 0 44 44" fill="none" stroke="#00b8de" stroke-width="2.5"><path d="M6 32l9-12 7 8 6-10 10 14"/><circle cx="28" cy="18" r="3" fill="#f24962" stroke="#f24962"/></svg>'
+};
+const themes=[
+ [ic.devs,T('Formalismes à événements discrets','Discrete-event formalisms'),T('DEVS et G-DEVS pour spécifier, vérifier et simuler des systèmes dynamiques ; outillage et environnements de modélisation.','DEVS and G-DEVS to specify, verify and simulate dynamic systems; modeling tools and environments.')],
+ [ic.hla,T('Simulation distribuée et co-simulation','Distributed simulation & co-simulation'),T('Fédérations HLA, unités FMI/FMU, synchronisation et intégration de simulateurs hétérogènes.','HLA federations, FMI/FMU units, synchronization and integration of heterogeneous simulators.')],
+ [ic.twin,T('Jumeaux numériques','Digital twins'),T('Jumeaux numériques distribués et interopérables pour l\'industrie, la maintenance, la santé et les territoires.','Distributed, interoperable digital twins for industry, maintenance, healthcare and territories.')],
+ [ic.inter,T('Interopérabilité des entreprises','Enterprise interoperability'),T('Approches dirigées par les modèles (GRAI, IDEF0, BPMN, CIMOSA) et ontologies pour faire coopérer les systèmes d\'information.','Model-driven approaches (GRAI, IDEF0, BPMN, CIMOSA) and ontologies to make information systems cooperate.')],
+ [ic.mas,T('Systèmes multi-agents','Multi-agent systems'),T('Simulation multi-agents de systèmes socio-techniques : maintenance collaborative, évacuation, réseaux sociaux.','Agent-based simulation of socio-technical systems: collaborative maintenance, evacuation, social networks.')],
+ [ic.ai,T('Simulation et IA','Simulation & AI'),T('Intelligence complémentaire : la simulation pour entraîner et éprouver l\'IA, l\'IA pour construire et piloter les modèles.','Complementary intelligence: simulation to train and test AI, AI to build and steer models.')]
+];
+document.getElementById('themes').innerHTML=themes.map(([i,h,p])=>`<div class="card">${i}<h3>${h}</h3><p>${p}</p></div>`).join('');
+
+const tl=[
+ ['2018 →',T('Professeur, IMT Mines Alès','Full Professor, IMT Mines Alès'),T('Directeur du laboratoire SyCoIA (CERIS)','Director of the SyCoIA Lab (CERIS)')],
+ ['2015',T('CRCT — congé de recherche','Research sabbatical (CRCT)'),T('Six mois consacrés à la recherche','Six months dedicated to research')],
+ ['2014',T('HDR, Université de Bordeaux','HDR (habilitation), University of Bordeaux'),T('Qualification CNU sections 27 et 61','Qualified in CNU sections 27 and 61')],
+ ['2007–2018',T('Maître de conférences, Université de Bordeaux','Associate Professor, University of Bordeaux'),T('Modélisation, interopérabilité et simulation des entreprises','Enterprise modeling, interoperability and simulation')]
+];
+document.getElementById('tl').innerHTML=tl.map(([y,b,s])=>`<div class="ev"><div class="y">${y}</div><div><b>${b}</b><span>${s}</span></div></div>`).join('');
+
+const pubs=[
+ ['2019','50 Summers of Computer Simulation','U. Durak, A. D\'Ambrogio, A. Tolk, S. Diallo, G. Zacharewicz, et al.','Summer of Simulation, Springer'],
+ ['2018','Value-based Learning Healthcare Systems: Integrative Modeling and Simulation','B. P. Zeigler, M. K. Traoré, G. Zacharewicz, R. Duboz','IET (Healthcare Technologies)'],
+ ['2017','Model-based approaches for interoperability of next generation enterprise information systems: state of the art and future challenges','G. Zacharewicz, S. Diallo, Y. Ducq, C. Agostinho, R. Jardim-Goncalves, H. Bazoun, Z. Wang, G. Doumeingts','Information Systems and e-Business Management'],
+ ['2016','Towards a sustainable interoperability in networked enterprise information systems: trends of knowledge and model-driven technology','C. Agostinho, Y. Ducq, G. Zacharewicz, J. Sarraipa, F. Lampathaki, R. Poler, R. Jardim-Goncalves','Computers in Industry, 79, 64–76'],
+ ['2010','A Generalized Discrete Event System (G-DEVS) flattened simulation structure: application to HLA compliant simulation of workflow','G. Zacharewicz, M. E.-A. Hamri, C. Frydman, N. Giambiasi','SIMULATION, 86(3), 181–197'],
+ ['2009','Short-lived ontology approach for agent/HLA federated enterprise interoperability','G. Zacharewicz, D. Chen, B. Vallespir','I-ESA 2009, IEEE, 329–335'],
+ ['2008','G-DEVS/HLA environment for distributed simulations of workflows','G. Zacharewicz, C. Frydman, N. Giambiasi','SIMULATION, 84(5), 197–213']
+];
+document.getElementById('pl').innerHTML=pubs.map(([y,t,a,v])=>`<li><div class="y">${y}</div><div><span class="t">${t}</span><span class="a">${a}</span><br><span class="v">${v}</span></div></li>`).join('');
+
+const courses=[
+ [T('Modélisation discrète','Discrete-event modeling'),T('Introduction à la modélisation et à la simulation, formalismes à événements discrets.','Introduction to modeling and simulation, discrete-event formalisms.')],
+ [T('Simulation à événements discrets','Discrete-event simulation'),T('Travaux pratiques de simulation de flux : ateliers, services, trafic urbain.','Hands-on flow simulation labs: workshops, services, urban traffic.')],
+ [T('Jumeaux numériques','Digital twins'),T('Concepts, architectures et mise en œuvre des jumeaux numériques et des processus métier.','Concepts, architectures and implementation of digital twins and business processes.')]
+];
+document.getElementById('courses').innerHTML=courses.map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}</p></div>`).join('');
+
+/* language */
+const root=document.documentElement;
+const setL=l=>{root.dataset.l=l;root.lang=l;try{localStorage.setItem('gz-lang',l)}catch(e){}};
+let saved=null;try{saved=localStorage.getItem('gz-lang')}catch(e){}
+setL(saved||((navigator.language||'fr').startsWith('fr')?'fr':'en'));
+document.getElementById('lg').addEventListener('click',()=>setL(root.dataset.l==='fr'?'en':'fr'));
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const cp=document.getElementById('cp');
+cp.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('gregory.zacharewicz@mines-ales.fr');cp.innerHTML=T('Adresse copiée ✓','Copied ✓')}
+  catch(e){cp.innerHTML=T('Copie impossible','Copy unavailable')}
+});
+
+/* hero network */
+const NS='http://www.w3.org/2000/svg';
+const mk=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const N=[{x:70,y:90,l:'Gen'},{x:220,y:80,l:'Queue'},{x:370,y:100,l:'Server'},{x:500,y:90,l:'Twin'},{x:150,y:230,l:'Agent'},{x:310,y:240,l:'HLA'},{x:470,y:230,l:'FMU'}];
+const E=[[0,1],[1,2],[2,3],[0,4],[4,5],[5,2],[5,6],[6,3],[1,5]];
+const lg=document.getElementById('links'),ng=document.getElementById('nodes'),tg=document.getElementById('toks');
+E.forEach(([a,b])=>lg.appendChild(mk('line',{x1:N[a].x,y1:N[a].y,x2:N[b].x,y2:N[b].y})));
+N.forEach((n,i)=>{
+  const g=mk('g',{});
+  g.appendChild(mk('rect',{x:n.x-42,y:n.y-24,width:84,height:48,rx:10,fill:'#0f2f52',stroke:i%3===0?'#f24962':'#00b8de','stroke-width':2}));
+  const t=mk('text',{x:n.x,y:n.y+5,'text-anchor':'middle',fill:'#fff','font-family':'Sora, sans-serif','font-size':14});t.textContent=n.l;g.appendChild(t);
+  ng.appendChild(g);n.r=g.firstChild;
+});
+const toks=E.map((e,i)=>{const c=mk('circle',{r:5,fill:i%2?'#00b8de':'#f24962'});tg.appendChild(c);return{e,p:Math.random(),v:.004+Math.random()*.004,c}});
+const tr=document.getElementById('traj'),now=document.getElementById('now');
+let pts=[],x=24,lvl=0;
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function step(){
+  toks.forEach(k=>{
+    k.p+=k.v;
+    if(k.p>=1){k.p=0;const n=N[k.e[1]];n.r.setAttribute('fill','#1d4f80');setTimeout(()=>n.r.setAttribute('fill','#0f2f52'),180);lvl=(lvl+1)%4}
+    const a=N[k.e[0]],b=N[k.e[1]];
+    k.c.setAttribute('cx',a.x+(b.x-a.x)*k.p);k.c.setAttribute('cy',a.y+(b.y-a.y)*k.p);
+  });
+  const y=410-lvl*12;
+  if(pts.length)pts.push(`${x},${pts[pts.length-1].split(',')[1]}`);
+  pts.push(`${x},${y}`);x+=1.2;
+  if(x>576){x=24;pts=[]}
+  tr.setAttribute('points',pts.join(' '));
+  now.setAttribute('x1',x);now.setAttribute('x2',x);
+  if(!still)requestAnimationFrame(step);
+}
+if(still){for(let i=0;i<300;i++){toks.forEach(k=>k.v=0);}step()}else requestAnimationFrame(step);
+}
+</script>
+</body>
+</html>
